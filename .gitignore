@@ -1,0 +1,13 @@
+# Only distribute the app and the test suite. Do not commit player snapshots.
+*.dat
+*.dat.*
+*inventory*.json
+*Inventory*.json
+lastData*
+*.csv
+Warframe-Palettes*.txt
+*.log
+.env*
+node_modules/
+.DS_Store
+Thumbs.db
